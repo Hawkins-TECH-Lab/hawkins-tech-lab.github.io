@@ -48,6 +48,7 @@
   journ: npj Sustainable Mobility and Transport
   volume: '3'
   issue: '1'
+  page: '54'
   pub_number: doi:10.1038/s44333-026-00123-2
   doi: 10.1038/s44333-026-00123-2
   arxiv: '2510.08611'
@@ -453,9 +454,21 @@
   doi: 10.2139/ssrn.5210957
   path: https://doi.org/10.2139/ssrn.5210957
   url_preprint: https://doi.org/10.2139/ssrn.5210957
-  hidden: true  # SSRN version of 'Why Do We Need Travel Behavior Theory...'
   categories:
   - Choice Model Methods
+  type: preprint
+  hidden: true
+- title: A theory-constrained framework for data-driven learning of multiple discrete-continuous choices
+  author: Huichang Lee, Jason Hawkins, Dongkyu Kim, Prateek Bansal, Eui-Jin Kim
+  date: '2025-01-01'
+  year: '2025'
+  journ: SSRN Preprint
+  pub_number: doi:10.2139/ssrn.5606976
+  doi: 10.2139/ssrn.5606976
+  path: https://doi.org/10.2139/ssrn.5606976
+  url_preprint: https://doi.org/10.2139/ssrn.5606976
+  categories:
+  - General Transport
   type: preprint
 - title: Electric vehicle and supply equipment adoption dynamics in the United States
   author: Hania Afzal, Jason Hawkins
@@ -589,6 +602,7 @@
   journ: Transportmetrica B Transport Dynamics
   volume: '12'
   issue: '1'
+  page: '2303042'
   pub_number: doi:10.1080/21680566.2024.2303042
   doi: 10.1080/21680566.2024.2303042
   arxiv: '2607.05862'
@@ -831,6 +845,35 @@
     matching, route choice, and pricing. The current situation is revealed, as well as prospects for future
     developments. Building on the review, new approaches are proposed to taxi sharing matching, route
     choice modelling, and pricing schemes to improve taxi sharing practices and broaden their application.'
+- title: 'Understanding the Impact of Autonomous Vehicles on Long-Distance Passenger and Freight Travel
+    in Texas: Final Report'
+  author: Kara Kockelman, Yantao Huang, Fatemeh Fakhrmoosavi, Kenneth A. Perrine, Priyanka Paithankar,
+    Jason Hawkins, Natalia Zuniga-Garcia, Maithreyi Vellimana
+  date: '2022-01-01'
+  year: '2022'
+  journ: ROSA P Preprint
+  path: https://rosap.ntl.bts.gov/view/dot/68788
+  url_preprint: https://rosap.ntl.bts.gov/view/dot/68788
+  categories:
+  - Vehicle Adoption
+  type: preprint
+  description: In efforts to predict the long-distance travel impacts (for passengers and freight) of
+    self-driving cars and trucks across Texas and the US, researchers estimated models for long-distance
+    domestic passenger and freight trips before and after the introduction of autonomous vehicles (AVs)
+    and applied the passenger models to a 10%synthetic US population (12.1M households and 28.1M individuals
+    across 73,056census tracts). To generate disaggregated passenger trips, travel demand models—including
+    trip frequency, season, purpose, party size, mode choice, and destination choice models—and a vehicle
+    ownership model were estimated. Different datasets, including a 2021 long-distance passenger AV survey
+    designed in this study, the 2016/17 National Household Travel Survey, and EPA Smart Location and FHWA
+    rJourney datasets, were used for model estimation. Assuming a $3,500 technology cost premium (e.g.
+    in year 2040), total person-miles traveled per capita for existing long-distance trips are estimated
+    to rise 35% (from 280 to 379 miles per month). For freight-travel impacts, a four-step travel demand
+    modeling process was used for trip generation and distribution, mode choice, and traffic assignment
+    across human-driven trucks, automated trucks (ATrucks), rail, and intermodal rail. When ATruck shipping
+    costs drop to half that of human-driven trucks, truck mode share is predicted to increase by4.2% (from
+    57.0% to 61.2%), with a 6.0% increase in ton-miles transported by truck. Such cost reductions are
+    expected to increase Texas trucks’ mode splits by over 10% on commodities like food, paper, and primary
+    metal.
 - title: 'The evolution of choice set formation in dwelling and location with rising prices: A decadal
     panel analysis in the Greater Toronto Area'
   author: Jason Hawkins, Khandker Nurul Habib
@@ -899,6 +942,37 @@
   categories:
   - General Transport
   type: article
+- title: Modelling Spatial Location Choice and Transition for a Changing Urban Landscape
+  author: Jason Hawkins
+  date: '2021-06-01'
+  year: '2021'
+  journ: TSpace (University of Toronto)
+  path: http://hdl.handle.net/1807/106371
+  url_source: http://hdl.handle.net/1807/106371
+  categories:
+  - Choice Model Methods
+  type: dissertation
+  description: This dissertation focuses on the integration of models of spatial location and transportation
+    decision-making that form the core of modern integrated urban models. A conceptual framework for the
+    modelling of household behaviour is developed from the theory of home production. This theory provides
+    a means of integrating individual time-use and household consumption of goods and services in a consistent
+    microeconomic model structure. It is shown that budgetary constraints on time-use and consumption
+    can be used to relate models of long-term location choice with activity-based transportation demand
+    models and macroeconomic models. The dissertation contains six empirical studies that develop elements
+    of the proposed conceptual framework for integrated urban modelling. The first two studies focus on
+    shifts in residential location choice. The first of these studies estimates a residential location
+    choice model that incorporates intra-household negotiations. The second study applies a choice set
+    formation model to a panel of residential location choice data to explore potential shifts in the
+    types of dwellings considered by households. A third location study applies a latent auction approach
+    to establishment location choice. It tests a structural specification of agglomeration using a generalized
+    nested logit correlation structure. The final three empirical studies focus on elements of the home
+    production model. The first of these studies develops a framework for data fusion and synthesis to
+    construct the dataset necessary for the estimation of the home production model. The model is then
+    derived from microeconomic foundations and estimated using this dataset. The final empirical study
+    isolates a component of the home production model; specifically, the relationship between population
+    density and household consumption. Taken together, the components of this dissertation provide a sophisticated
+    framework for the integrated modelling of urban systems and empirical validation of several elements
+    of the framework.
 - title: 'Assessing the impacts of COVID-19 on urban passenger travel demand in the greater Toronto area:
     description of a multi-pronged and multi-staged study with initial results'
   author: Khandker Nurul Habib, Jason Hawkins, Saeed Shakib, Patrick Loa, Sk. Md. Mashrur, Alireza Dianat,
@@ -1265,6 +1339,7 @@
   journ: Transportation in Developing Economies
   volume: '4'
   issue: '1'
+  page: '4'
   pub_number: doi:10.1007/s40890-018-0057-1
   doi: 10.1007/s40890-018-0057-1
   path: https://doi.org/10.1007/s40890-018-0057-1
