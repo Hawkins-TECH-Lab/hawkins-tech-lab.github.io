@@ -1,4 +1,33 @@
 # Publication list. Hand edits are safe: see scripts/update_pubs.py for conventions.
+- title: Mobility behavior evolution during an emergency
+  author: Omid Armantalab, Jason Hawkins, Wissam Kontar
+  date: '2026-12-04'
+  year: '2026'
+  journ: Transportation Research Interdisciplinary Perspectives
+  volume: '41'
+  page: 102386–102386
+  pub_number: doi:10.1016/j.trip.2026.102386
+  doi: 10.1016/j.trip.2026.102386
+  path: https://doi.org/10.1016/j.trip.2026.102386
+  url_source: https://doi.org/10.1016/j.trip.2026.102386
+  categories:
+  - General Transport
+  type: article
+  description: 'Understanding human mobility during emergencies is critical for strengthening urban preparedness
+    and guiding emergency management. This study examines two commonly used mobility behavior types: returners,
+    who repeatedly visit a limited set of locations, and explorers, who travel across broader destinations.
+    We analyze how individuals shift between these types over a 15-day emergency period in a densely populated
+    metropolitan region using the YJMob100K dataset. Beyond static comparisons, we analyze how mobility
+    evolves over time under normal and emergency conditions, across weekdays and weekends, and inside
+    versus outside neighborhood boundaries. Results show that about 13 days of data are needed to detect
+    clear behavioral shifts beyond essential locations from normal to emergency in this case study. During
+    prolonged emergencies, individuals resume visits to non-essential locations more slowly than under
+    normal conditions. Compared with shifts between normal periods, explorers moved toward returner behavior
+    during the emergency more than returners moved the other way. Additionally, explorers markedly reduce
+    long distance travel, while weekends and holidays consistently exhibit returner-like, short distance
+    patterns. Results also show that residents of low Points of Interest (POI) density neighborhoods,
+    averaging roughly 61 POIs, travel to POI rich areas averaging 80 to 108 POIs in both normal and emergency
+    periods.'
 - title: An EVSE equity analysis framework considering differential job access
   author: Donya Negahbani, Ben Aaron, Jason Hawkins
   date: '2026-09-01'
@@ -392,6 +421,27 @@
     rates for both PEV and HEV. Centrally located states maintain high US brand vehicle ownership rates,
     while West and East Coast states show consistently low rates, with declining diffusing into neighboring
     regions.
+- title: Distance effects
+  author: Jason Hawkins
+  date: '2025-08-07'
+  year: '2025'
+  journ: Edward Elgar Publishing eBooks
+  page: 436–437
+  pub_number: doi:10.4337/9781800379282.00223
+  doi: 10.4337/9781800379282.00223
+  path: https://doi.org/10.4337/9781800379282.00223
+  url_source: https://doi.org/10.4337/9781800379282.00223
+  categories:
+  - General Transport
+  type: reference-entry
+  description: This is a definition of distance effect in the Thematic Encyclopedia of Regional Science.
+    This thematic Encyclopedia explores the multifaceted world of regional science, presenting a systematic
+    and coherent overview of its central topics. It highlights the interdisciplinary nature of the field,
+    examining the wide range of concepts, theories, methods and models that shape spatial-oriented approaches
+    to the social sciences. Contributions from expert scholars delve into key aspects of regional science,
+    from urban poverty and natural resource management to smart cities and AI. Highly accessible entries
+    cover the definition, history, theoretical background, and applications of each topic, as well as
+    avenues for future research.
 - title: 'Integrating StreetLight Data, EPS Smart Location Data, and Road Attributes: A Random Forest
     Approach to Multimodal Traffic Calibration in Lincoln, Nebraska'
   author: Mohammad S. Elayan, Nicholas Aldridge, Jason Hawkins, Yunwoo Nam
@@ -400,6 +450,7 @@
   journ: Journal of Transportation Engineering Part A Systems
   volume: '151'
   issue: '8'
+  page: '04025062'
   pub_number: doi:10.1061/jtepbs.teeng-8949
   doi: 10.1061/jtepbs.teeng-8949
   path: https://doi.org/10.1061/jtepbs.teeng-8949
@@ -851,12 +902,13 @@
     Jason Hawkins, Natalia Zuniga-Garcia, Maithreyi Vellimana
   date: '2022-01-01'
   year: '2022'
-  journ: ROSA P Preprint
+  journ: ROSA P
   path: https://rosap.ntl.bts.gov/view/dot/68788
+  url_source: https://rosap.ntl.bts.gov/view/dot/68788
   url_preprint: https://rosap.ntl.bts.gov/view/dot/68788
   categories:
   - Vehicle Adoption
-  type: preprint
+  type: report
   description: In efforts to predict the long-distance travel impacts (for passengers and freight) of
     self-driving cars and trucks across Texas and the US, researchers estimated models for long-distance
     domestic passenger and freight trips before and after the introduction of autonomous vehicles (AVs)
